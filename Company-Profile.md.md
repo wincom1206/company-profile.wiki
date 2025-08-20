@@ -1,6 +1,6 @@
 # 企业简介
 
-[🏠 返回首页](../wiki)
+[🏠 返回首页](../)
 
 <img width="256" height="256" alt="未命名-1 fw" src="https://github.com/user-attachments/assets/8f7e1483-34da-45ef-beac-7fbad3e189dc" />
 
@@ -148,4 +148,4 @@
 
 </details>
 
-[🏠 返回首页](./Home.md) | [📦 查看产品系列](../Products/VM-Series.md)
+[🏠 返回首页](../) | [📦 查看产品系列](../Products/VM-Series.md)
