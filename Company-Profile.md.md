@@ -2,7 +2,7 @@
 
 [返回首页](./Home.md)
 
-[![Company Image](https://via.placeholder.com/800x300?text=Company+Group+Photo+or+Office)](http://www.winkooo.com)
+<img width="256" height="256" alt="未命名-1 fw" src="https://github.com/user-attachments/assets/8f7e1483-34da-45ef-beac-7fbad3e189dc" />
 
 ## 关于我们
 
