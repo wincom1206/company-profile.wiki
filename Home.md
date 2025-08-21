@@ -64,7 +64,7 @@
 ---
 ## 技术文档
 
-- [产品手册](.../product-manuals)
+- [产品手册](../product-manuals)
 
 ## 软件工具
 
